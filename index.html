@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Henry D'joston - BTS SIO SISR</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#3b82f6', secondary: '#64748b' },
+                    borderRadius: { 'button': '8px' }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .timeline-item::before { content: ''; position: absolute; left: -9px; top: 0; width: 18px; height: 18px; border-radius: 50%; background-color: #3b82f6; z-index: 1; }
+        .timeline-item::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background-color: #e5e7eb; transform: translateX(-0.5px); }
+        .timeline-item:last-child::after { height: 20px; }
+        .skill-bar { height: 8px; background-color: #e5e7eb; border-radius: 4px; overflow: hidden; }
+        .skill-progress { height: 100%; background-color: #3b82f6; transition: width 1s ease-in-out; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-sm z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#accueil" class="text-2xl font-['Pacifico'] text-primary">Henry</a>
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#accueil" class="hover:text-primary transition-colors">Accueil</a>
+                <a href="#a-propos" class="hover:text-primary transition-colors">À propos</a>
+                <a href="#parcours" class="hover:text-primary transition-colors">Parcours</a>
+                <a href="#competences" class="hover:text-primary transition-colors">Compétences</a>
+                <a href="#veille" class="hover:text-primary transition-colors">Veille</a>
+                <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="accueil" class="pt-32 pb-20 bg-gradient-to-br from-blue-50 to-white">
+        <div class="container mx-auto px-6 flex flex-col md:row items-center">
+            <div class="md:w-1/2">
+                <h1 class="text-5xl font-bold text-gray-900 mb-4">HENRY D'joston</h1>
+                <h2 class="text-2xl font-medium text-blue-600 mb-6">Futur Administrateur Systèmes et Réseaux</h2>
+                <p class="text-lg text-gray-600 mb-8">Actuellement en BTS SIO option SISR, je me spécialise dans la gestion des infrastructures IT, la virtualisation et la sécurisation des données.</p>
+                <div class="flex gap-4">
+                    <a href="#contact" class="bg-primary text-white px-6 py-3 rounded-button hover:bg-blue-700 transition">Me contacter</a>
+                    <a href="#parcours" class="border border-gray-300 px-6 py-3 rounded-button hover:bg-gray-50 transition">Mon parcours</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parcours" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">Mon Parcours</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <div>
+                    <h3 class="text-2xl font-semibold mb-8 flex items-center"><i class="ri-briefcase-line mr-3 text-primary"></i>Expériences</h3>
+                    <div class="relative pl-8 border-l-2 border-gray-200 ml-2">
+                        <div class="mb-10 relative">
+                            <div class="absolute -left-[41px] bg-primary w-4 h-4 rounded-full border-4 border-white"></div>
+                            <h4 class="text-xl font-bold">Stage Administration Réseau</h4>
+                            <p class="text-primary font-medium">Mairie de Cayenne</p>
+                            <p class="text-gray-500 text-sm mb-2">Juin 2025 - Juillet 2025</p>
+                            <p class="text-gray-700 text-sm">Maintenance du parc informatique, configuration de switches, et support utilisateur de proximité.</p>
+                        </div>
+                        <div class="mb-10 relative">
+                            <div class="absolute -left-[41px] bg-primary w-4 h-4 rounded-full border-4 border-white"></div>
+                            <h4 class="text-xl font-bold">Technicien Énergies Renouvelables (Stage)</h4>
+                            <p class="text-primary font-medium">Lycée J.M. Michotte</p>
+                            <p class="text-gray-500 text-sm mb-2">2023 - 2024</p>
+                            <p class="text-gray-700 text-sm">Installation de systèmes solaires et maintenance électrique.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold mb-8 flex items-center"><i class="ri-graduation-cap-line mr-3 text-primary"></i>Formations</h3>
+                    <div class="relative pl-8 border-l-2 border-gray-200 ml-2">
+                        <div class="mb-10 relative">
+                            <div class="absolute -left-[41px] bg-blue-400 w-4 h-4 rounded-full border-4 border-white"></div>
+                            <h4 class="text-xl font-bold">BTS SIO Option SISR</h4>
+                            <p class="text-primary font-medium">Lycée Melkior-Garré</p>
+                            <p class="text-gray-500 text-sm mb-2">2024 - Présent</p>
+                        </div>
+                        <div class="mb-10 relative">
+                            <div class="absolute -left-[41px] bg-blue-400 w-4 h-4 rounded-full border-4 border-white"></div>
+                            <h4 class="text-xl font-bold">BAC Pro Électrotechnique</h4>
+                            <p class="text-primary font-medium">Lycée J.M. Michotte</p>
+                            <p class="text-gray-500 text-sm mb-2">Obtenu en 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">Compétences Techniques</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="ri-server-line text-3xl text-primary mb-4 block"></i>
+                    <h3 class="text-xl font-bold mb-4">Systèmes & Réseaux</h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Windows Server (AD DS, DNS)</span><span>75%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Linux (Debian/Ubuntu)</span><span>60%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 60%"></div></div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Configuration Cisco (VLAN, Routage)</span><span>65%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 65%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="ri-shield-check-line text-3xl text-primary mb-4 block"></i>
+                    <h3 class="text-xl font-bold mb-4">Sécurité & Cloud</h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Virtualisation (VMware, Proxmox)</span><span>80%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Pare-feu & VPN (pfSense)</span><span>55%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 55%"></div></div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Sauvegarde (Veeam)</span><span>50%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 50%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="p-6 bg-gray-50 rounded-xl border border-gray-100">
+                    <i class="ri-terminal-box-line text-3xl text-primary mb-4 block"></i>
+                    <h3 class="text-xl font-bold mb-4">Dev & Outils</h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Scripting (Bash, PowerShell)</span><span>45%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 45%"></div></div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>HTML / CSS / JS</span><span>70%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 70%"></div></div>
+                        </li>
+                        <li>
+                            <div class="flex justify-between mb-1 text-sm font-medium"><span>Git / GitHub</span><span>60%</span></div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 60%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="veille" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Veille Technologique</h2>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h4 class="font-bold text-lg mb-2">Thème : La Cybersécurité</h4>
+                    <p class="text-gray-600 text-sm">Suivi des vulnérabilités Zero-Day et des nouvelles méthodes de protection des infrastructures critiques.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h4 class="font-bold text-lg mb-2">Outils de veille</h4>
+                    <p class="text-gray-600 text-sm">Utilisation de flux RSS (Feedly), suivi de l'ANSSI, et lecture de médias spécialisés comme Le Monde Informatique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-12 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold mb-4">Me contacter</h2>
+            <p class="mb-6 text-gray-400">Disponible pour un stage ou une alternance.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:contacthenrydjoston5@gmail.com" class="hover:text-primary transition-colors text-2xl"><i class="ri-mail-line"></i></a>
+                <a href="#" class="hover:text-primary transition-colors text-2xl"><i class="ri-linkedin-box-line"></i></a>
+                <a href="#" class="hover:text-primary transition-colors text-2xl"><i class="ri-github-line"></i></a>
+            </div>
+            <p class="mt-10 text-gray-500 text-sm">© 2026 Henry D'joston. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
